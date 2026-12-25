@@ -1,25 +1,35 @@
-# app
+# Z Skoru Anomali Tespiti
 
-> Bu depo, **1000_kurumsal_web_arayuzlu_python_projesi (1).zip** paketinden otomatik olarak oluşturuldu.
+> Operasyonel metriklerdeki olağandışı sapmaları (outlier) Z-skoru ile yakalar.
 
-## Dosyalar
+A small Python web utility for the Tarim_Teknolojileri domain (module 0208). It serves a locally generated HTML interface using Python's built-in HTTP server and opens it in the default browser.
 
-| Dosya | Açıklama |
-|-------|----------|
-| `Proje_0208_Tarim_Teknolojileri_Z_Skoru_Anomali_Tespiti/app.py` | Python kaynağı |
-| `README.md` | Bu belge |
-| `LICENSE` | MIT lisansı |
+## Functionality
 
-## Çalıştırma
+Operasyonel metriklerdeki olağandışı sapmaları (outlier) Z-skoru ile yakalar.
+
+## Requirements
+
+- Python 3.9+
+- Python standard library; no third-party packages are declared.
+
+## Run
 
 ```bash
 python Proje_0208_Tarim_Teknolojileri_Z_Skoru_Anomali_Tespiti/app.py
 ```
 
-## Kaynak
+The server binds to `127.0.0.1` on an available local port. Stop with `Ctrl+C`.
 
-Depo: https://github.com/e19405739-oss/app-48
+## Files
 
-## Lisans
+- `Proje_0208_Tarim_Teknolojileri_Z_Skoru_Anomali_Tespiti/app.py` — Python application and embedded HTML/CSS interface.
+- `LICENSE` — MIT license.
 
-Bu proje [MIT](LICENSE) lisansı ile dağıtılmaktadır.
+## Verification
+
+This README documents the checked-in source. Runtime behavior and automated tests have not been independently verified.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
