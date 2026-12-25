@@ -8,6 +8,8 @@ A small Python web utility for the Tarim_Teknolojileri domain (module 0208). It 
 
 Operasyonel metriklerdeki olağandışı sapmaları (outlier) Z-skoru ile yakalar.
 
+> **Source status:** The current Python source contains an indentation error inside `hesapla()`. Python will raise an `IndentationError` before the application starts. This README describes the intended function based on the implementation; the source has not been represented as runnable or tested.
+
 ## Requirements
 
 - Python 3.9+
